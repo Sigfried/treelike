@@ -16,3 +16,7 @@ TreeLike will be most helpful with files of between about 4 and
 20 columns. It should be fine with at least tens of thousands of rows,
 but it hasn't been well tested.
 
+### License
+
+Copyright 2013-2015 Sigfried Gold. Licensed under [GPL-3.0](LICENSE).
+The third-party libraries in `lib/` keep their own licenses.
